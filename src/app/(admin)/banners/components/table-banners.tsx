@@ -1,7 +1,7 @@
 'use client'
 import { Button } from '@/components/ui/button';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
-import { Banner } from '@prisma/client';
+import { Banner } from '@/app/generated/prisma/client';
 import Image from 'next/image';
 import Link from 'next/link';
 import ModalFormEditBanner from './modal-edit-banner';

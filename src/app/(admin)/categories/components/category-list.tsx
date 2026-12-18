@@ -6,7 +6,7 @@ import Link from "next/link";
 import Spinner from "@/components/spinner";
 import { Button } from "@/components/ui/button";
 import { ExternalLink, List, Trash2 } from "lucide-react";
-import { Category } from "@prisma/client";
+import { Category } from "@/app/generated/prisma/client";
 import ModalFormCategory from "./modal-form-category";
 import SearchInput from "@/components/search-input";
 

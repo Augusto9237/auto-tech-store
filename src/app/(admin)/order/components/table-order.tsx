@@ -20,7 +20,7 @@ import { deleteOrder, getOrders } from "@/actions/order";
 import { toast } from "@/components/ui/use-toast";
 import { AdminContext } from "@/providers/admin";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import { OrderProduct } from "@prisma/client";
+import { OrderProduct } from "@/app/generated/prisma/client";
 
 export default function TableOrder() {
     const { orders, customers, setOrders } = useContext(AdminContext)

@@ -31,7 +31,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { getUsersTeam, updateUserTeam } from "@/actions/team"
 import { AdminContext } from "@/providers/admin"
 import { useSession } from "next-auth/react"
-import { UserTeam } from "@prisma/client"
+import { UserTeam } from "@/app/generated/prisma/client"
 
 const defaultValues = {
     id: "",

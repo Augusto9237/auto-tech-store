@@ -1,6 +1,6 @@
 import { formatReal } from "@/helpers/formatReal";
 import { computeProductTotalPrice } from "@/helpers/product";
-import { Decimal } from "@prisma/client/runtime/library";
+import { Decimal } from "@/app/generated/prisma/internal/prismaNamespace";
 import Image from "next/image";
 
 interface ProductItemProps {

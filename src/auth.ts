@@ -8,7 +8,7 @@ import { cookies } from "next/headers"
 
 
 export const { auth, handlers, signIn, signOut } = NextAuth({
-    adapter: PrismaAdapter(prismaClient),
+    adapter: PrismaAdapter(prismaClient as any),
     session: { strategy: "jwt" },
     providers: [
         Credentials({

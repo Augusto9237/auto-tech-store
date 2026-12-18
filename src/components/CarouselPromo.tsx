@@ -5,7 +5,7 @@ import { Carousel, CarouselApi, CarouselContent, CarouselItem, CarouselNext, Car
 import Image from "next/image";
 import Autoplay from "embla-carousel-autoplay"
 import PromoBanner from "@/app/(public)/(home)/components/promo-banner";
-import { Banner } from "@prisma/client";
+import { Banner } from "@/app/generated/prisma/client";
 import Link from "next/link";
 
 interface CarouselProps {

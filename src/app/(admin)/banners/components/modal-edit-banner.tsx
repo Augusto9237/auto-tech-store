@@ -28,7 +28,7 @@ import { toast } from "@/components/ui/use-toast"
 import { useContext, useState } from "react"
 import { createBanner, updateBanner } from "@/actions/banner"
 import ModalAddImage from "./modal-add-image"
-import { Banner } from "@prisma/client"
+import { Banner } from "@/app/generated/prisma/client"
 
 interface ModalFormEditBannerProps {
     banner: Banner

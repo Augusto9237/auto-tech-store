@@ -29,7 +29,7 @@ import { toast } from "@/components/ui/use-toast"
 import { useContext, useEffect, useState } from "react"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 import { getUsersTeam, updateUserTeam } from "@/actions/team"
-import { UserTeam } from "@prisma/client"
+import { UserTeam } from "@/app/generated/prisma/client"
 import { set } from "date-fns"
 import { AdminContext } from "@/providers/admin"
 

@@ -1,4 +1,4 @@
-import { OrderStatus } from "@prisma/client";
+import { OrderStatus } from "@/app/generated/prisma/client";
 
 export const getOrderStatus = (orderStatus: OrderStatus) => {
     return {

@@ -5,8 +5,8 @@ import { getOrders } from "@/actions/order";
 import { getProducts } from "@/actions/products";
 import { getUsersTeam } from "@/actions/team";
 
-import { Category, Prisma, Product, User, UserTeam } from "@prisma/client";
-import { Decimal } from "@prisma/client/runtime/library";
+import { Category, Prisma, Product, User, UserTeam } from "@/app/generated/prisma/client";
+import { Decimal } from "@/app/generated/prisma/internal/prismaNamespace";
 import { Dispatch, ReactNode, SetStateAction, createContext, use, useEffect, useState } from "react";
 
 export interface ICartContext {

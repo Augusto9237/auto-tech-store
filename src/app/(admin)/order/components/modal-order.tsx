@@ -12,7 +12,7 @@ import {
 import { Separator } from "@/components/ui/separator";
 import { formatReal } from "@/helpers/formatReal";
 import { computeProductTotalPrice } from "@/helpers/product";
-import { Prisma } from "@prisma/client";
+import { Prisma } from "@/app/generated/prisma/client";
 import { format } from "date-fns";
 import { ExternalLink} from "lucide-react";
 import { useMemo, useState } from "react";

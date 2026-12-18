@@ -1,4 +1,4 @@
-import { Product } from "@prisma/client";
+import { Product } from "@/app/generated/prisma/client";
 
 export interface ProductWithTotalPrice extends Product {
     totalPrice: number;

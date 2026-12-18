@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { formatReal } from "@/helpers/formatReal";
 import { computeProductTotalPrice } from "@/helpers/product";
-import { Prisma } from "@prisma/client"
+import { Prisma } from "@/app/generated/prisma/client"
 import { ArrowLeftIcon, ArrowRightIcon, TrashIcon } from "lucide-react";
 import Image from "next/image";
 import { Dispatch, SetStateAction } from "react";

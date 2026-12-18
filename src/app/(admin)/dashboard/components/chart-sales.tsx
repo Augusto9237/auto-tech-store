@@ -20,7 +20,7 @@ import {
 import { useContext } from "react"
 import { AdminContext } from "@/providers/admin"
 import { TotalSumOrders } from "@/helpers/order"
-import { Prisma } from "@prisma/client"
+import { Prisma } from "@/app/generated/prisma/client"
 
 
 const chartConfig = {

@@ -1,6 +1,6 @@
 import ProductItem from "@/components/ui/product-item";
 import { computeProductTotalPrice } from "@/helpers/product";
-import { Product } from "@prisma/client";
+import { Product } from "@/app/generated/prisma/client";
 
 interface ProductListProps {
     products: Product[]

@@ -14,7 +14,7 @@ import { formatReal } from "@/helpers/formatReal";
 import LoginCustomer from "../login-customer";
 import { Payment } from "@/actions/payment";
 import { useRouter } from "next/navigation";
-import { Product } from "@prisma/client";
+import { Product } from "@/app/generated/prisma/client";
 import { getProduct } from "@/actions/products";
 import { toast } from "./use-toast";
 import Spinner from "../spinner";

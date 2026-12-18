@@ -1,7 +1,7 @@
 "use server";
 import { prismaClient } from "@/lib/prisma";
 import { CartProduct } from "@/providers/cart";
-import { OrderProduct, Prisma, Product } from "@prisma/client";
+import { OrderProduct, Prisma, Product } from "@/app/generated/prisma/client";
 import { revalidatePath } from "next/cache";
 
 

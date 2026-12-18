@@ -1,5 +1,5 @@
 import { CATEGORY_ICON } from "@/constants/category-icon";
-import { Category } from "@prisma/client";
+import { Category } from "@/app/generated/prisma/client";
 import Image from "next/image";
 import Link from "next/link";
 

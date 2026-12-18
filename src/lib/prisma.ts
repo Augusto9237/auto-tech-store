@@ -1,17 +1,14 @@
-import { PrismaClient } from "@prisma/client";
+import { PrismaClient } from "@/app/generated/prisma/client";
+import { PrismaPg } from "@prisma/adapter-pg";
 
-declare global {
-    var cachedPrisma: PrismaClient;
-}
+const globalForPrisma = global as unknown as { prisma: PrismaClient };
 
-let prisma: PrismaClient;
-if (process.env.NODE_ENV === "production") {
-    prisma = new PrismaClient()
-} else {
-    if (!globalThis.cachedPrisma) {
-        globalThis.cachedPrisma = new PrismaClient();
-    }
-    prisma = globalThis.cachedPrisma;
-}
+export const prisma =
+  globalForPrisma.prisma ??
+  new PrismaClient({
+    adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL! }),
+  });
 
-export const prismaClient = prisma
+if (process.env.NODE_ENV !== "production") globalForPrisma.prisma = prisma;
+
+export const prismaClient = prisma;
